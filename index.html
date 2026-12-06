@@ -4,10 +4,30 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Git и GitHub — практикум</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Первый проект Git</h1>
-    <p>Учебный репозиторий для курса ITDoctor.</p>
+    <header class="top">
+        <a class="brand" href="index.html">GitPractice</a>
+        <a href="README.md">Репозиторий и запуск</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Git и GitHub<br>на практике</h1>
+            <p>Небольшой сайт из учебного репозитория. Его история показывает первый коммит, работу в ветках и разрешение конфликта.</p>
+            <a class="primary" href="docs/markdown.md">Открыть примеры Markdown</a>
+        </section>
+        <section class="practice" aria-labelledby="commands-heading">
+            <h2 id="commands-heading">Команды для показа</h2>
+            <div class="command-list">
+                <button type="button" data-git-command="git status --short" aria-pressed="true">Статус</button>
+                <button type="button" data-git-command="git log --graph --oneline --decorate --all" aria-pressed="false">История</button>
+                <button type="button" data-git-command="git branch -vv" aria-pressed="false">Ветки</button>
+            </div>
+            <pre aria-live="polite"><code id="current-command">git status --short</code></pre>
+            <a href="docs/assets/git-history.png">Посмотреть граф коммитов</a>
+        </section>
+    </main>
 </body>
 </html>
-<!-- Изменение из клона для урока 10. -->
