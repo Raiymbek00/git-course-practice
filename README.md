@@ -7,6 +7,7 @@
 - [Сайт на GitHub Pages](https://raiymbek00.github.io/git-course-practice/) показывает команды для статуса, истории и веток. Для локального просмотра откройте [index.html](index.html).
 - [Задания по всем 24 урокам](docs/course.md) перечислены в порядке видео. У каждого урока указано, что сделано и что открыть для проверки.
 - [Примеры Markdown](docs/markdown.md) содержат разметку из урока 18.
+- [HTML-фрагмент на GitHub Gist](https://gist.github.com/Raiymbek00/f1963b98cea9f74e1286a53cf3388ff5) опубликован в уроке 20. Изменения видны в разделе Revisions.
 - [README профиля](https://github.com/Raiymbek00) опубликован в уроке 22. Для урока 23 можно открыть [слитый Pull Request](https://github.com/Raiymbek00/Spoon-Knife/pull/1).
 
 ## Как посмотреть историю
